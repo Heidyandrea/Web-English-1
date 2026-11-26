@@ -1,810 +1,281 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>NeuroFluency — Despierta tu cerebro bilingüe y habla inglés en 90 días</title>
-<meta name="description" content="El mismo mecanismo con el que aprendiste español, aplicado al inglés. Sin memorizar una sola regla." />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroFluency — Despierta el cerebro bilingüe que ya tienes</title>
+<meta name="description" content="NeuroFluency English Course: un método para hablar inglés basado en cómo tu cerebro adquiere un idioma, sin memorizar reglas. Método NeuroInmersión en 5 fases.">
+<meta property="og:title" content="NeuroFluency — Despierta el cerebro bilingüe que ya tienes">
+<meta property="og:description" content="El mismo mecanismo con el que aprendiste español, aplicado al inglés.">
+<meta property="og:image" content="https://i.imgur.com/1deq1z0.jpeg">
+<meta property="og:url" content="https://englishwithheidy.com/">
+<link rel="canonical" href="https://englishwithheidy.com/">
+<meta name="theme-color" content="#07070C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          ink: '#0A0710',
-          ink2: '#120D1F',
-          orange: { DEFAULT:'#FF7A45', soft:'#FFA35C', dim:'#7A3A1C' },
-          violet: { DEFAULT:'#8B5CF6', soft:'#C6A9FF', dim:'#3D2A6E' },
-          pink: { DEFAULT:'#E056FD' },
-          ivory: '#F5F3FF',
-        },
-        fontFamily: {
-          display: ["'Sora'", 'sans-serif'],
-          sans: ["'Inter'", 'sans-serif'],
-        },
-      },
-    },
-  }
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  * { -webkit-tap-highlight-color: transparent; }
-  html { scroll-behavior: smooth; }
-  body { background:#0A0710; font-family:'Inter',sans-serif; color:#F5F3FF; overflow-x:hidden; }
-  h1,h2,h3,.font-display { font-family:'Sora',sans-serif; }
+:root{
+  --bg:#07070C;--bg2:#0C0B14;--bg3:#12101D;
+  --line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.16);
+  --text:#EEECF6;--muted:#A39FB6;--dim:#6F6B82;
+  --gold:#E3B964;--gold2:#F6DA9A;--gold3:#B8893A;
+  --violet:#8B5CF6;--violet2:#B9A2FF;--teal:#2DD4BF;--teal2:#7CF0DF;
+  --serif:'Instrument Serif',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:#120d02}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.narrow{max-width:780px}
+.serif{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em}
+.gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,var(--gold3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:20px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);padding:6px 12px;border-radius:99px;border:1px solid rgba(227,185,100,.3);background:rgba(227,185,100,.07)}
+h1{font-size:clamp(32px,5.4vw,60px);line-height:1.06;font-weight:800;letter-spacing:-.025em}
+h1 .serif{font-size:1.1em}
+h2{font-size:clamp(26px,3.6vw,40px);line-height:1.12;font-weight:800;letter-spacing:-.02em;margin-top:14px}
+h2 .serif{font-size:1.12em}
+.lead{font-size:clamp(16px,1.6vw,19px);color:#D3D0E0;margin-top:18px;max-width:640px}
+.sub{color:var(--muted);font-size:16px;margin-top:12px;max-width:640px}
+.center{text-align:center}.center .sub,.center .lead{margin-inline:auto}
+section{padding:72px 0;position:relative}
+.alt{background:linear-gradient(180deg,var(--bg),var(--bg2) 18%,var(--bg2) 82%,var(--bg))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:15px;letter-spacing:.02em;padding:15px 24px;border-radius:14px;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-gold{color:#160f02;background:linear-gradient(135deg,var(--gold2),var(--gold) 45%,#D29A3E);box-shadow:0 10px 28px -10px rgba(227,185,100,.6)}
+.btn-ghost{border:1px solid var(--line2);color:var(--text);background:rgba(255,255,255,.04)}
 
-  .dotgrid {
-    background-image: radial-gradient(rgba(245,243,255,0.14) 1px, transparent 1px);
-    background-size: 22px 22px;
-  }
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,7,12,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-weight:800;font-size:18px;letter-spacing:-.01em}
+.brand span{color:var(--gold)}
+.links{display:flex;gap:22px;font-size:14px;color:var(--muted);font-weight:600}
+.links a:hover{color:var(--text)}
 
-  .glass {
-    background: rgba(255,255,255,0.03);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border: 1px solid rgba(255,255,255,0.08);
-  }
-  .glass-orange { border-color: rgba(255,122,69,0.28); box-shadow: 0 0 0 1px rgba(255,122,69,0.08) inset, 0 20px 60px -20px rgba(255,122,69,0.25); }
-  .glass-violet { border-color: rgba(139,92,246,0.28); box-shadow: 0 0 0 1px rgba(139,92,246,0.08) inset, 0 20px 60px -20px rgba(139,92,246,0.3); }
+/* hero */
+.hero{padding:72px 0 64px;overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-img{position:relative;border-radius:24px;padding:2px;background:linear-gradient(150deg,var(--gold),var(--violet) 50%,var(--teal))}
+.hero-img img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;object-position:top;width:100%}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:1}
 
-  .ring-orb { position:absolute; border-radius:50%; border:1.5px solid; filter: blur(0.3px); pointer-events:none; }
+/* problems */
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:32px}
+.pcard{padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.pcard b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:28px;line-height:1;color:var(--gold);min-width:34px}
+.pcard p{color:#D6D3E2;font-size:15px}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(24px,3vw,34px);line-height:1.25;text-align:center;max-width:800px;margin:48px auto 0;color:#F0EEF7}
 
-  .badge-pill {
-    display:inline-flex; align-items:center; gap:.5rem;
-    background: rgba(10,7,16,0.7); border:1px solid rgba(255,255,255,0.14);
-    border-radius:999px; padding:.5rem 1.1rem; font-size:.8rem; color:#F5F3FF;
-    backdrop-filter: blur(8px);
-  }
+/* two systems */
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.sys .glass{padding:26px}
+.sys h3{font-size:20px;font-weight:800;margin-bottom:8px}
+.sys .off{border-color:rgba(242,86,109,.3)}
+.sys .on{border-color:rgba(45,212,191,.45);box-shadow:0 0 36px -14px rgba(45,212,191,.5)}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.12em;padding:3px 9px;border-radius:6px;margin-bottom:12px}
+.tag.r{background:rgba(242,86,109,.18);color:#FF97A6}.tag.g{background:rgba(45,212,191,.18);color:var(--teal2)}
+.sys p{color:var(--muted);font-size:15px}
 
-  .btn-primary {
-    background: linear-gradient(135deg, #FFA35C 0%, #FF7A45 45%, #E056FD 100%);
-    color:#170B08; font-weight:700; box-shadow: 0 10px 34px -8px rgba(255,122,69,0.55);
-    transition: transform .2s ease, box-shadow .2s ease;
-  }
-  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 14px 44px -6px rgba(224,86,253,0.55); }
+/* phases */
+.phases{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:36px}
+.ph{padding:20px 18px}
+.ph .n{font-family:var(--serif);font-style:italic;font-size:44px;line-height:.9;color:rgba(227,185,100,.35)}
+.ph h3{font-size:17px;font-weight:800;margin-top:8px}
+.ph p{color:var(--muted);font-size:14px;margin-top:8px}
+.phase-img{margin-top:28px;border-radius:20px;border:1px solid var(--line)}
 
-  .btn-ghost { background: rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.14); color:#F5F3FF; }
-  .btn-ghost:hover { background: rgba(255,255,255,0.08); }
+/* testimonials */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;align-items:start}
+.tgrid .glass{padding:12px}
+.tgrid img{border-radius:12px}
 
-  .divider { height:1px; width:100%; background:linear-gradient(90deg, transparent, rgba(245,243,255,0.14), transparent); }
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;padding:32px}
+.about img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:top;width:100%;border:1px solid rgba(227,185,100,.35)}
+.about h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(24px,2.8vw,32px);line-height:1.2}
+.about p{color:#C9C6D6;margin-top:14px}
+.about .mission{margin-top:18px;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(227,185,100,.08);border-radius:10px;color:#fff;font-weight:600}
 
-  .reveal { opacity:0; transform:translateY(26px); transition:opacity .7s cubic-bezier(.4,0,.2,1), transform .7s cubic-bezier(.4,0,.2,1); }
-  .reveal.in { opacity:1; transform:translateY(0); }
-  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}.d6{transition-delay:.48s}
-  @media (prefers-reduced-motion: reduce){ .reveal{opacity:1!important;transform:none!important;transition:none!important} }
+/* contact */
+.contact{padding:36px;text-align:center}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.cinfo{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px;text-align:left}
+.cinfo div{padding:16px;border:1px solid var(--line);border-radius:14px;background:rgba(0,0,0,.25)}
+.cinfo small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+.cinfo b{display:block;margin-top:4px;font-size:15px;word-break:break-word}
 
-  .text-grad { background: linear-gradient(90deg, #FFA35C, #E056FD); -webkit-background-clip:text; background-clip:text; color:transparent; }
+/* footer */
+footer{border-top:1px solid var(--line);padding:36px 0 44px;color:var(--dim);font-size:13px}
+footer .legal{color:var(--muted);line-height:1.7}
+footer .legal strong{color:var(--text)}
+footer .flinks{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px}
+footer .flinks a{color:var(--gold)}
+footer .disc{margin-top:16px;font-size:12px}
 
-  .glow-blob { position:absolute; border-radius:50%; filter: blur(90px); pointer-events:none; }
-
-  ::selection { background: rgba(224,86,253,0.35); color:#fff; }
-  .tabular { font-variant-numeric: tabular-nums; }
-
-  .accordion-body { max-height:0; overflow:hidden; transition:max-height .35s ease; }
-  .accordion.open .accordion-body { max-height:400px; }
-  .accordion.open .accordion-icon { transform:rotate(45deg); }
-  .accordion-icon { transition: transform .3s ease; }
-
-  .modal-backdrop { background: rgba(10,7,16,0.85); backdrop-filter: blur(6px); }
-
-  .num-chip { font-family:'Sora',sans-serif; font-weight:700; }
-
-  /* ---- animaciones de atención ---- */
-  @keyframes badgePulse {
-    0%,100% { box-shadow: 0 0 0 0 rgba(255,163,92,0.45); }
-    50% { box-shadow: 0 0 0 8px rgba(255,163,92,0); }
-  }
-  .badge-attention { animation: badgePulse 2.2s ease-in-out infinite; }
-
-  @keyframes sparkleSpin {
-    0%,100% { transform: scale(1) rotate(0deg); }
-    50% { transform: scale(1.25) rotate(20deg); }
-  }
-  .sparkle-spin { animation: sparkleSpin 1.8s ease-in-out infinite; transform-origin:center; }
-
-  @keyframes niZoom {
-    0%,100% { transform: scale(1); }
-    50% { transform: scale(1.08); }
-  }
-  .ni-zoom { display:inline-block; background: linear-gradient(90deg, #FFA35C, #E056FD); -webkit-background-clip:text; background-clip:text; color:transparent; animation: niZoom 2.4s ease-in-out infinite; transform-origin:center; }
-
-  @keyframes softGlow {
-    0%,100% { text-shadow: 0 0 0px rgba(224,86,253,0); }
-    50% { text-shadow: 0 0 24px rgba(224,86,253,0.5); }
-  }
-  .glow-attention { animation: softGlow 2.6s ease-in-out infinite; }
-
-  @keyframes ctaZoom {
-    0%,100% { transform: scale(1); }
-    50% { transform: scale(1.045); }
-  }
-  .cta-zoom { animation: ctaZoom 1.6s ease-in-out infinite; }
-
-  /* máquina de escribir */
-  .typewriter { display:inline; }
-  .typewriter .tw-cursor {
-    display:inline-block; width:2px; margin-left:2px;
-    background:#FFA35C; animation: blinkCursor .75s step-end infinite;
-  }
-  @keyframes blinkCursor { 50% { opacity: 0; } }
-
-  .phase-icon-img { width:100%; max-width:150px; margin:0 auto; filter: drop-shadow(0 0 18px rgba(139,92,246,0.25)); }
-
-  .video-wrap { position: relative; }
-  .play-overlay {
-    position: absolute; inset: 0;
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
-    background: rgba(10,7,16,0.28);
-    cursor: pointer;
-    transition: opacity .25s ease;
-  }
-  .play-overlay.hidden { opacity: 0; pointer-events: none; }
-  .play-btn {
-    width: 56px; height: 56px; border-radius: 50%;
-    background: linear-gradient(135deg, #FFA35C 0%, #FF7A45 45%, #E056FD 100%);
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 8px 26px -4px rgba(255,122,69,0.6);
-    animation: ctaZoom 1.8s ease-in-out infinite;
-  }
-  .play-btn svg { margin-left: 3px; }
-  .play-hint {
-    font-size: .72rem; letter-spacing: .04em; color: #F5F3FF;
-    background: rgba(10,7,16,0.55); padding: 4px 12px; border-radius: 999px;
-  }
+@media (max-width:960px){
+  .hero-grid,.about{grid-template-columns:1fr}
+  .hero-img{max-width:380px;margin:0 auto}
+  .phases{grid-template-columns:1fr 1fr}
+  .tgrid{grid-template-columns:1fr}
+  .links{display:none}
+  .about{padding:20px}
+  .about img{max-width:340px;margin:0 auto}
+}
+@media (max-width:640px){
+  section{padding:52px 0}
+  .pgrid,.sys,.phases,.cinfo{grid-template-columns:1fr}
+  .contact{padding:24px 16px}
+  .hero{padding:44px 0 40px}
+}
 </style>
 </head>
-<body class="antialiased">
+<body>
 
-<!-- URGENCY BANNER -->
-<div class="fixed top-0 left-0 right-0 z-[60] bg-gradient-to-r from-[#3a1f0d] via-[#2a1440] to-[#3a1140] border-b border-white/10">
-  <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-center gap-2 text-center">
-    <span class="text-[11px] sm:text-xs tracking-wide text-ivory/80 font-medium">Tu descuento especial termina en:</span>
-    <span id="countdown" class="tabular text-xs sm:text-sm font-bold text-orange-soft">30:00</span>
-  </div>
-</div>
-
-<!-- NAVBAR -->
-<div class="fixed top-[34px] left-0 right-0 z-50 px-4 sm:px-6 pt-3">
-  <nav class="glass max-w-4xl mx-auto rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between">
-    <a href="#hero" class="flex items-center gap-2">
-      <svg width="24" height="20" viewBox="0 0 60 46" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path stroke="#FF9A56" d="M28 8C22 4 12 6 10 14C6 15 4 20 6 24C4 28 6 33 10 34C11 39 17 42 22 40C25 42 28 40 28 37V11C28 9.5 28.5 8.8 28 8Z" stroke-width="1.6" stroke-linejoin="round"/>
-        <path stroke="#B266FF" d="M32 8C38 4 48 6 50 14C54 15 56 20 54 24C56 28 54 33 50 34C49 39 43 42 38 40C35 42 32 40 32 37V11C32 9.5 31.5 8.8 32 8Z" stroke-width="1.6" stroke-linejoin="round"/>
-      </svg>
-      <span class="font-display font-semibold text-lg text-ivory">NeuroFluency</span>
-    </a>
-    <div class="hidden md:flex items-center gap-7 text-sm text-ivory/70">
-      <a href="#mecanismo" class="hover:text-ivory transition-colors">El método</a>
-      <a href="#fases" class="hover:text-ivory transition-colors">Fases</a>
-      <a href="#testimonios" class="hover:text-ivory transition-colors">Resultados</a>
-    </div>
-  </nav>
-</div>
-
-<!-- ============ 1. HERO ============ -->
-<section id="hero" class="relative min-h-[100svh] flex flex-col overflow-hidden pt-28 dotgrid">
-  <div class="glow-blob w-[600px] h-[600px] bg-orange/50 -left-40 top-10 opacity-40"></div>
-  <div class="glow-blob w-[600px] h-[600px] bg-violet/50 -right-40 top-10 opacity-40"></div>
-  <div class="absolute inset-0 bg-gradient-to-b from-transparent via-ink/40 to-ink"></div>
-
-  <svg class="absolute -left-56 bottom-0 w-[720px] h-[720px] opacity-70" viewBox="0 0 720 720" fill="none">
-    <defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFA35C"/><stop offset="100%" stop-color="#FF7A45" stop-opacity="0"/></linearGradient></defs>
-    <circle cx="360" cy="360" r="300" stroke="url(#og)" stroke-width="2"/>
-    <circle cx="360" cy="360" r="230" stroke="url(#og)" stroke-width="1" opacity="0.5"/>
-  </svg>
-  <svg class="absolute -right-56 top-24 w-[720px] h-[720px] opacity-70" viewBox="0 0 720 720" fill="none">
-    <defs><linearGradient id="vg" x1="1" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#C6A9FF"/><stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient></defs>
-    <circle cx="360" cy="360" r="300" stroke="url(#vg)" stroke-width="2"/>
-    <circle cx="360" cy="360" r="230" stroke="url(#vg)" stroke-width="1" opacity="0.5"/>
-  </svg>
-
-  <div class="relative z-10 flex-1 flex flex-col items-center justify-center px-5 sm:px-6 py-10 text-center max-w-4xl mx-auto">
-    <span class="reveal in badge-pill mb-7 badge-attention">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFA35C" class="sparkle-spin"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg>
-      Método <span class="ni-zoom">NeuroInmersión</span>
-    </span>
-
-    <h1 class="reveal in d1 font-display font-bold text-[2.1rem] leading-[1.15] sm:text-6xl sm:leading-[1.08] lg:text-[4rem] lg:leading-[1.06] text-ivory tracking-tight max-w-3xl">
-      Despierta tu cerebro <span class="text-grad">bilingüe</span> y habla inglés en <span class="text-grad">90 días</span>.
-    </h1>
-    <p class="reveal in d2 mt-4 font-display font-semibold text-xl sm:text-2xl text-ivory/90">
-      Sin memorizar una sola regla.
-    </p>
-    <p class="reveal in d3 mt-3 text-ivory/55 text-sm sm:text-lg max-w-xl">
-      El mismo mecanismo con el que aprendiste español, aplicado al inglés.
-    </p>
-
-  </div>
-</section>
-
-<!-- ============ 2. IDENTIFICACIÓN ============ -->
-<section id="identificacion" class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 dotgrid overflow-hidden">
-  <div class="glow-blob w-[500px] h-[500px] bg-violet/30 left-1/2 -translate-x-1/2 top-0 opacity-30"></div>
-  <div class="relative max-w-3xl mx-auto text-center mb-12">
-    <span class="reveal badge-pill">Si estás acá, probablemente...</span>
-  </div>
-  <div class="relative max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4">
-    <div class="reveal glass rounded-2xl p-5 flex gap-3"><span class="text-orange-soft shrink-0">01</span><p class="text-sm text-ivory/75">Te bloqueas y te quedas en blanco en el momento de hablar — aunque en tu cabeza sepas exactamente lo que quieres decir.</p></div>
-    <div class="reveal d1 glass rounded-2xl p-5 flex gap-3"><span class="text-violet-soft shrink-0">02</span><p class="text-sm text-ivory/75">No entiendes cuando los nativos hablan rápido, aunque el inglés "de libro" sí lo entiendes perfecto.</p></div>
-    <div class="reveal d2 glass rounded-2xl p-5 flex gap-3"><span class="text-orange-soft shrink-0">03</span><p class="text-sm text-ivory/75">Te ofreces a escribir en vez de hablar, porque por escrito sí controlas lo que dices.</p></div>
-    <div class="reveal d3 glass rounded-2xl p-5 flex gap-3"><span class="text-violet-soft shrink-0">04</span><p class="text-sm text-ivory/75">En una reunión de trabajo o una llamada con un cliente internacional, dejas que otro hable por ti.</p></div>
-    <div class="reveal d4 glass rounded-2xl p-5 flex gap-3"><span class="text-orange-soft shrink-0">05</span><p class="text-sm text-ivory/75">Evitas situaciones donde tengas que hablar inglés — un viaje, un evento, una llamada — y prefieres esconderte con tal de no exponerte.</p></div>
-    <div class="reveal d5 glass rounded-2xl p-5 flex gap-3"><span class="text-violet-soft shrink-0">06</span><p class="text-sm text-ivory/75">Llevas años "estudiando" inglés — colegio, apps, cursos — pero sigues sin poder sostener ni una conversación básica.</p></div>
-  </div>
-  <div class="reveal d6 max-w-4xl mx-auto mt-4">
-    <div class="glass rounded-2xl p-5 flex gap-3"><span class="text-orange-soft shrink-0">07</span><p class="text-sm text-ivory/75">Ya intentaste método tras método, y en el fondo sabes que el problema nunca fue falta de esfuerzo.</p></div>
-  </div>
-  <p class="reveal max-w-xl mx-auto text-center mt-12 text-ivory/55 text-base leading-relaxed">
-    Son señales distintas, pero todas llevan al mismo lugar: llevas años intentando aprender inglés y ese "click" nunca termina de llegar. Y en algún momento te preguntaste: <span class="text-ivory italic">¿por qué a mí no se me queda?</span>
-  </p>
-</section>
-
-<!-- ============ 3. REENCUADRE ============ -->
-<section class="relative bg-ink py-14 sm:py-28 px-5 sm:px-6 overflow-hidden">
-  <div class="glow-blob w-[500px] h-[500px] bg-orange/25 -left-32 top-1/2 -translate-y-1/2"></div>
-  <div class="reveal relative max-w-2xl mx-auto text-center">
-    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl leading-tight text-ivory">El problema nunca fue tu capacidad. <span class="text-grad">Fue el método</span> con el que te enseñaron.</h2>
-    <p class="mt-6 text-ivory/60 text-base sm:text-lg leading-relaxed">
-      Te enseñaron el inglés como si fuera una materia que se aprueba con un examen: reglas, listas, vocabulario suelto para memorizar de un día para otro.<br/><br/>
-      Pero hablar un idioma no es una materia — es una habilidad.<br/>
-      Y una habilidad no se memoriza. Se entrena.
-    </p>
-    <p class="mt-8 font-display font-semibold text-xl sm:text-2xl text-grad">Activa tu cerebro, no tu memoria.</p>
-  </div>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 4. MECANISMO ============ -->
-<section id="mecanismo" class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 dotgrid overflow-hidden">
-  <div class="max-w-3xl mx-auto text-center mb-10">
-    <span class="reveal badge-pill">El descubrimiento detrás del método</span>
-    <h2 class="reveal d1 font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory mt-6 glow-attention">Tu cerebro no tiene un sistema para aprender inglés. Tiene dos.</h2>
-    <p class="reveal d2 text-ivory/50 mt-3 text-base sm:text-lg">Y probablemente entrenaste el equivocado.</p>
-  </div>
-
-  <div class="relative max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
-    <div class="reveal d1 glass glass-orange rounded-3xl p-7">
-      <span class="text-xs tracking-widest uppercase text-orange-soft/80">El que entiende</span>
-      <p class="mt-3 text-ivory/80 text-sm sm:text-base leading-relaxed">Memoriza reglas, conjugaciones y vocabulario. Es el que te enseñaron en el colegio. Es el que usas para pasar un examen.</p>
-    </div>
-    <div class="reveal d2 glass glass-violet rounded-3xl p-7">
-      <span class="text-xs tracking-widest uppercase text-violet-soft/80">El que habla</span>
-      <p class="mt-3 text-ivory/80 text-sm sm:text-base leading-relaxed">Responde solo, sin pensar, sin traducir. El mismo sistema con el que ya hablas español perfecto, sin haber memorizado sus reglas.</p>
+<nav>
+  <div class="wrap">
+    <a href="#" class="brand">Neuro<span>Fluency</span></a>
+    <div class="links">
+      <a href="#metodo">El método</a>
+      <a href="#fases">Fases</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#nosotros">Quiénes somos</a>
+      <a href="#contacto">Contacto</a>
     </div>
   </div>
+</nav>
 
-  <div class="reveal d3 max-w-2xl mx-auto text-center">
-    <p class="text-ivory/70 text-sm sm:text-base leading-relaxed">El problema es que casi todos los métodos entrenan el primero, cuando lo que te hace falta es entrenar el segundo.</p>
-    <p class="mt-5 font-display font-semibold text-xl sm:text-2xl text-ivory">A ese proceso lo llamamos <span class="ni-zoom">NeuroInmersión</span>.</p>
-    <p class="mt-2 text-ivory/50 text-sm">El método que activa el sistema que te hace hablar, no el que te hace estudiar.</p>
-    <p class="mt-6 text-ivory/35 text-xs">No es una teoría nueva — es como adquiriste tu primer idioma. Nosotros solo lo aplicamos al inglés, de forma estructurada.</p>
-  </div>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 5. IMAGINA ============ -->
-<section class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6">
-  <div class="max-w-3xl mx-auto text-center mb-14">
-    <span class="reveal badge-pill">Haz este ejercicio conmigo por un momento...</span>
-    <h2 class="reveal d1 font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory mt-6">Ahora imagina lo que cambia en tu vida cuando tu cerebro por fin hable inglés <span class="text-grad">sin esfuerzo</span>.</h2>
-  </div>
-
-  <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
-    <div class="reveal glass glass-orange rounded-3xl p-8">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFA35C" stroke-width="1.6" class="mb-3"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-      <span class="text-[11px] tracking-widest uppercase text-orange-soft/70">Dinero y oportunidad</span>
-      <p class="mt-3 text-ivory/75 text-sm sm:text-base leading-relaxed">Imagina postularte a esa vacante que nunca aplicaste por miedo a la entrevista en inglés. Imagina cerrar un cliente internacional sin necesitar a nadie que traduzca por ti.</p>
-    </div>
-    <div class="reveal d1 glass glass-violet rounded-3xl p-8">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#C6A9FF" stroke-width="1.6" class="mb-3"><path d="M2 16.5L22 9l-7 3.5L11 20l-2-6-7-2.5z"/></svg>
-      <span class="text-[11px] tracking-widest uppercase text-violet-soft/70">Libertad para moverte</span>
-      <p class="mt-3 text-ivory/75 text-sm sm:text-base leading-relaxed">Imagina viajar, hacer un trámite o vivir en otro país resolviendo tu día a día tú mismo — sin depender de nadie, sin traductor de Google.</p>
-    </div>
-  </div>
-  <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-5">
-    <div class="reveal d2 glass rounded-3xl p-6">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFA35C" stroke-width="1.6" class="mb-2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
-      <span class="text-[11px] tracking-widest uppercase text-orange-soft/70">Conexión real</span><p class="mt-2 text-ivory/70 text-sm leading-relaxed">Una conversación donde no piensas la gramática — estás ahí, entendiendo el chiste, siendo tú mismo en otro idioma.</p></div>
-    <div class="reveal d3 glass rounded-3xl p-6">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C6A9FF" stroke-width="1.6" class="mb-2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
-      <span class="text-[11px] tracking-widest uppercase text-violet-soft/70">Identidad</span><p class="mt-2 text-ivory/70 text-sm leading-relaxed">Dejar de sentir que hablas "mal" inglés. Dejar de disculparte antes de hablar.</p></div>
-    <div class="reveal d4 glass rounded-3xl p-6">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFA35C" stroke-width="1.6" class="mb-2"><path d="M3 21V10l9-6 9 6v11h-6v-6H9v6H3z"/></svg>
-      <span class="text-[11px] tracking-widest uppercase text-orange-soft/70">Familia</span><p class="mt-2 text-ivory/70 text-sm leading-relaxed">Entender lo que tu hijo te cuenta de su día sin que tenga que traducírtelo.</p></div>
-  </div>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 6. DIFERENCIACIÓN + FASES + BLOQUEOS ============ -->
-<section id="fases" class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 dotgrid overflow-hidden">
-  <div class="glow-blob w-[500px] h-[500px] bg-orange/20 -right-40 top-0"></div>
-
-  <div class="relative max-w-3xl mx-auto text-center mb-14">
-    <h2 class="reveal font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory">¿Por qué <span class="ni-zoom">NeuroFluency</span> no se parece a nada que ya intentaste?</h2>
-  </div>
-  <div class="relative max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
-    <div class="reveal glass rounded-2xl p-6">
-      <div class="flex items-center gap-2 mb-1"><span class="num-chip text-orange-soft text-sm">01</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA35C" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
-      <p class="mt-2 font-display font-semibold text-ivory text-base sm:text-lg">El objetivo no es que estudies más</p>
-      <p class="mt-1 text-ivory/70 text-sm leading-relaxed">Es que actives el sistema correcto. Sigues una secuencia diseñada según cómo tu cerebro realmente adquiere un idioma.</p>
-    </div>
-    <div class="reveal d1 glass rounded-2xl p-6">
-      <div class="flex items-center gap-2 mb-1"><span class="num-chip text-violet-soft text-sm">02</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6A9FF" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
-      <p class="mt-2 font-display font-semibold text-ivory text-base sm:text-lg">No lo haces con listas</p>
-      <p class="mt-1 text-ivory/70 text-sm leading-relaxed">Lo haces con historias diseñadas para tu nivel exacto, no vocabulario genérico que se olvida en una semana.</p>
-    </div>
-    <div class="reveal d2 glass rounded-2xl p-6">
-      <div class="flex items-center gap-2 mb-1"><span class="num-chip text-orange-soft text-sm">03</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA35C" stroke-width="1.6"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
-      <p class="mt-2 font-display font-semibold text-ivory text-base sm:text-lg">No es una app de rachas e insignias</p>
-      <p class="mt-1 text-ivory/70 text-sm leading-relaxed">Es un sistema que da resultados reales: hablar, entender, responder.</p>
-    </div>
-    <div class="reveal d3 glass rounded-2xl p-6">
-      <div class="flex items-center gap-2 mb-1"><span class="num-chip text-violet-soft text-sm">04</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6A9FF" stroke-width="1.6"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M8 12l2.5 2.5L16 9"/></svg></div>
-      <p class="mt-2 font-display font-semibold text-ivory text-base sm:text-lg">No son reglas para memorizar</p>
-      <p class="mt-1 text-ivory/70 text-sm leading-relaxed">Es una secuencia para automatizar — tu cerebro deja de necesitar pensar la regla.</p>
-    </div>
-  </div>
-  <p class="reveal d4 relative text-center text-ivory/50 text-sm sm:text-base max-w-lg mx-auto mb-20">Esto no se trata de aprender más inglés. Se trata de entrenar el que ya tienes, en el orden correcto.</p>
-
-  <div class="relative max-w-3xl mx-auto text-center mb-10">
-    <h2 class="reveal font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory">
-      <span class="typewriter-wrap"><span id="typewriterPhrase" class="typewriter" data-text="Así se activa tu cerebro bilingüe — fase por fase."></span><span class="tw-cursor">&nbsp;</span></span>
-    </h2>
-  </div>
-
-  <div class="reveal max-w-5xl mx-auto mb-16">
-    <img src="https://i.imgur.com/iTswy4x.png" alt="Las 5 fases de NeuroFluency: Despertar, Conexión, Inmersión, Transformación, Fluidez Real" class="w-full rounded-2xl" />
-  </div>
-
-  <div class="relative max-w-3xl mx-auto">
-    <div class="absolute left-[27px] sm:left-[31px] top-2 bottom-2 w-px bg-gradient-to-b from-orange via-violet to-pink opacity-30"></div>
-
-    <div class="reveal flex gap-5 sm:gap-7 pb-9">
-      <div class="num-chip shrink-0 w-14 h-14 rounded-full glass glass-orange flex items-center justify-center text-lg text-orange-soft">1</div>
-      <div class="pt-1"><h3 class="font-display font-semibold text-lg text-ivory flex items-center gap-2">Despertar</h3>
-        <p class="mt-2 text-ivory/65 text-sm leading-relaxed">Entrenas el oído para reconocer el inglés real — el que hablan las personas, no el de los audios de examen. A través de <span class="text-ivory">Relatos Inmersivos</span>, historias diseñadas para llevarte de no entender nada a entender lo esencial.</p></div>
-    </div>
-    <div class="reveal d1 flex gap-5 sm:gap-7 pb-9">
-      <div class="num-chip shrink-0 w-14 h-14 rounded-full glass glass-violet flex items-center justify-center text-lg text-violet-soft">2</div>
-      <div class="pt-1"><h3 class="font-display font-semibold text-lg text-ivory flex items-center gap-2">Conexión</h3>
-        <p class="mt-2 text-ivory/65 text-sm leading-relaxed">Conectas con el inglés sin traducir primero. Tu cerebro deja de buscar palabra por palabra y empieza a reconocer frases completas.</p></div>
-    </div>
-    <div class="reveal d2 flex gap-5 sm:gap-7 pb-9">
-      <div class="num-chip shrink-0 w-14 h-14 rounded-full glass glass-orange flex items-center justify-center text-lg text-orange-soft">3</div>
-      <div class="pt-1"><h3 class="font-display font-semibold text-lg text-ivory flex items-center gap-2">Inmersión</h3>
-        <p class="mt-2 text-ivory/65 text-sm leading-relaxed">Aquí nace la fluidez. Te sumerges en los sonidos y acentos reales del inglés cotidiano — el entrenamiento auditivo que prepara tu oído y boca para hablar.</p></div>
-    </div>
-    <div class="reveal d3 flex gap-5 sm:gap-7 pb-9">
-      <div class="num-chip shrink-0 w-14 h-14 rounded-full glass glass-violet flex items-center justify-center text-lg text-violet-soft">4</div>
-      <div class="pt-1"><h3 class="font-display font-semibold text-lg text-ivory flex items-center gap-2">Transformación</h3>
-        <p class="mt-2 text-ivory/65 text-sm leading-relaxed">Aprendes a sonar como un nativo, no como un libro de texto. Con una técnica de repetición activa, entrenas ritmo y entonación — y empiezas a hablar sin traducir mentalmente antes.</p></div>
-    </div>
-    <div class="reveal d4 flex gap-5 sm:gap-7">
-      <div class="num-chip shrink-0 w-14 h-14 rounded-full glass flex items-center justify-center text-lg text-pink">5</div>
-      <div class="pt-1"><h3 class="font-display font-semibold text-lg text-ivory flex items-center gap-2">Fluidez Real</h3>
-        <p class="mt-2 text-ivory/65 text-sm leading-relaxed">Hablas con confianza — con nativos, contigo mismo, o con un sistema de práctica por IA que activa tu voz aunque no tengas con quién practicar. Tu cerebro ya no necesita memorizar: responde solo.</p></div>
-    </div>
-  </div>
-
-  <!-- diagrama de bloqueos -->
-  <div class="relative max-w-4xl mx-auto mt-24">
-    <h3 class="reveal text-center font-display font-semibold text-2xl sm:text-3xl text-ivory mb-12">Cinco bloqueos. Cinco fases. Una sola salida.</h3>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-      <div class="reveal glass glass-orange rounded-2xl p-5"><span class="text-xs tracking-widest uppercase text-orange-soft/70">Despertar</span><p class="mt-2 text-ivory/75 text-sm">"No entiendo a los nativos cuando hablan rápido."</p><p class="mt-1 text-xs text-ivory/40 italic">Miedo: me da vergüenza pedir que repitan.</p></div>
-      <div class="reveal d1 glass glass-violet rounded-2xl p-5"><span class="text-xs tracking-widest uppercase text-violet-soft/70">Conexión</span><p class="mt-2 text-ivory/75 text-sm">"Sé palabras, pero no me salen armadas en frase."</p><p class="mt-1 text-xs text-ivory/40 italic">Miedo: pierdo el momento pensando en español.</p></div>
-      <div class="reveal d2 glass glass-orange rounded-2xl p-5"><span class="text-xs tracking-widest uppercase text-orange-soft/70">Inmersión</span><p class="mt-2 text-ivory/75 text-sm">"Sigo traduciendo todo en mi cabeza mientras escucho."</p><p class="mt-1 text-xs text-ivory/40 italic">Miedo: siempre voy un paso atrás.</p></div>
-      <div class="reveal d3 glass glass-violet rounded-2xl p-5"><span class="text-xs tracking-widest uppercase text-violet-soft/70">Transformación</span><p class="mt-2 text-ivory/75 text-sm">"Me quedo en blanco cuando me preguntan algo directo."</p><p class="mt-1 text-xs text-ivory/40 italic">Miedo: dejo que otros hablen por mí.</p></div>
-    </div>
-    <div class="reveal d4 max-w-sm mx-auto glass rounded-2xl p-6 text-center" style="border-color: rgba(224,86,253,0.3);">
-      <span class="text-xs tracking-widest uppercase text-pink">Fluidez Real</span>
-      <p class="mt-2 text-ivory/75 text-sm">Confianza. Nace cuando resuelves los cuatro bloqueos anteriores.</p>
-    </div>
-  </div>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 7. TESTIMONIOS ============ -->
-<section id="testimonios" class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6">
-  <div class="max-w-3xl mx-auto text-center mb-14">
-    <span class="reveal badge-pill">Resultados reales</span>
-    <h2 class="reveal d1 font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory mt-6">Esto es lo que pasa cuando activas el sistema correcto de tu cerebro.</h2>
-    <p class="reveal d2 text-ivory/50 mt-3 text-base">Ellos son alumnos que empezaron exactamente donde tú estás ahora.</p>
-  </div>
-  <div class="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
-    <div class="reveal glass rounded-2xl overflow-hidden">
-      <div class="aspect-video video-wrap">
-        <video class="w-full h-full" src="videos/Paola_logro__sus_metas.mp4" poster="thumbs/Paola_logro__sus_metas.jpg" title="Paola logró sus metas" controls playsinline preload="metadata"></video>
-        <div class="play-overlay"><span class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#170B08"><path d="M8 5v14l11-7z"/></svg></span><span class="play-hint">Toca para reproducir</span></div>
-      </div>
-      <div class="p-5">
-        <div class="flex items-center gap-2 text-[11px] tracking-wide text-orange-soft/80 uppercase mb-2">
-          <span class="font-semibold text-ivory normal-case text-sm">Paola</span><span class="text-ivory/25">·</span><span>Ecuador</span><span class="text-ivory/25">·</span><span>25 años</span>
-        </div>
-        <p class="text-ivory font-medium text-sm leading-snug">Pasó de estudiar inglés a usarlo en su trabajo.</p>
-        <p class="mt-1.5 text-ivory/55 text-sm leading-relaxed">Hoy puede comunicarse en inglés y desenvolverse con mayor seguridad en su entorno laboral.</p>
-      </div>
-    </div>
-    <div class="reveal d1 glass rounded-2xl overflow-hidden">
-      <div class="aspect-video video-wrap">
-        <video class="w-full h-full" src="videos/Mario_aprendio__desde_cero.mp4" poster="thumbs/Mario_aprendio__desde_cero.jpg" title="Mario aprendió desde cero" controls playsinline preload="metadata"></video>
-        <div class="play-overlay"><span class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#170B08"><path d="M8 5v14l11-7z"/></svg></span><span class="play-hint">Toca para reproducir</span></div>
-      </div>
-      <div class="p-5">
-        <div class="flex items-center gap-2 text-[11px] tracking-wide text-violet-soft/80 uppercase mb-2">
-          <span class="font-semibold text-ivory normal-case text-sm">Mario</span><span class="text-ivory/25">·</span><span>México</span><span class="text-ivory/25">·</span><span>47 años</span><span class="text-ivory/25">·</span><span>vive en EE. UU.</span>
-        </div>
-        <p class="text-ivory font-medium text-sm leading-snug">Llegó con inglés desde cero y hoy puede comunicarse con su jefe.</p>
-        <p class="mt-1.5 text-ivory/55 text-sm leading-relaxed">Después de meses en el programa, comenzó a desenvolverse en inglés en su día a día.</p>
-      </div>
-    </div>
-    <div class="reveal d2 glass rounded-2xl overflow-hidden">
-      <div class="aspect-video video-wrap">
-        <video class="w-full h-full" src="videos/Jean_vencio__sus_bloqueos.mp4" poster="thumbs/Jean_vencio__sus_bloqueos.jpg" title="Jean venció sus bloqueos" controls playsinline preload="metadata"></video>
-        <div class="play-overlay"><span class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#170B08"><path d="M8 5v14l11-7z"/></svg></span><span class="play-hint">Toca para reproducir</span></div>
-      </div>
-      <div class="p-5">
-        <div class="flex items-center gap-2 text-[11px] tracking-wide text-orange-soft/80 uppercase mb-2">
-          <span class="font-semibold text-ivory normal-case text-sm">Jean</span><span class="text-ivory/25">·</span><span>Colombia</span><span class="text-ivory/25">·</span><span>28 años</span>
-        </div>
-        <p class="text-ivory font-medium text-sm leading-snug">De sentirse bloqueado al hablar a comunicarse en inglés.</p>
-        <p class="mt-1.5 text-ivory/55 text-sm leading-relaxed">Hoy puede conversar con personas de diferentes partes del mundo y usar el inglés en su trabajo.</p>
-      </div>
-    </div>
-    <div class="reveal d3 glass rounded-2xl overflow-hidden">
-      <div class="aspect-video video-wrap">
-        <video class="w-full h-full" src="videos/Diana_entiende_y_habla_con_nativos.mp4" poster="thumbs/Diana_entiende_y_habla_con_nativos.jpg" title="Diana entiende y habla con nativos" controls playsinline preload="metadata"></video>
-        <div class="play-overlay"><span class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#170B08"><path d="M8 5v14l11-7z"/></svg></span><span class="play-hint">Toca para reproducir</span></div>
-      </div>
-      <div class="p-5">
-        <div class="flex items-center gap-2 text-[11px] tracking-wide text-violet-soft/80 uppercase mb-2">
-          <span class="font-semibold text-ivory normal-case text-sm">Diana</span><span class="text-ivory/25">·</span><span>México</span><span class="text-ivory/25">·</span><span>vive en EE. UU.</span>
-        </div>
-        <p class="text-ivory font-medium text-sm leading-snug">Necesitaba el inglés para crecer profesionalmente.</p>
-        <p class="mt-1.5 text-ivory/55 text-sm leading-relaxed">Hoy entiende mucho mejor a los nativos y puede comunicarse con ellos con mayor seguridad.</p>
-      </div>
-    </div>
-  </div>
-  <div class="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4">
-    <div class="reveal glass rounded-2xl overflow-hidden flex items-center justify-center bg-black/20"><img src="https://i.imgur.com/JCEIHWc.jpeg" alt="Captura de testimonio de alumno" class="w-full h-auto object-contain" /></div>
-    <div class="reveal d1 glass rounded-2xl overflow-hidden flex items-center justify-center bg-black/20"><img src="https://i.imgur.com/AY26cX2.jpeg" alt="Captura de testimonio de alumno" class="w-full h-auto object-contain" /></div>
-    <div class="reveal d2 glass rounded-2xl overflow-hidden flex items-center justify-center bg-black/20"><img src="https://i.imgur.com/IWINlHU.png" alt="Captura de testimonio de alumno" class="w-full h-auto object-contain" /></div>
-  </div>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 8. HISTORIA ============ -->
-<section class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 overflow-hidden dotgrid">
-  <div class="glow-blob w-[500px] h-[500px] bg-violet/25 -left-40 bottom-0"></div>
-  <div class="relative max-w-3xl mx-auto">
-    <span class="reveal badge-pill">Quién está detrás de esto</span>
-    <h2 class="reveal d1 font-display font-semibold text-2xl sm:text-3xl text-ivory mt-6 italic">"Yo también me quedé en blanco. Por eso sé exactamente cómo sacarte de ahí."</h2>
-
-    <div class="reveal d2 mt-8 grid grid-cols-1 sm:grid-cols-[220px_1fr] gap-6 sm:gap-8 items-start">
-      <div class="glass glass-violet rounded-3xl overflow-hidden aspect-[4/5] sm:aspect-auto sm:h-full max-w-[220px] mx-auto sm:mx-0">
-        <img src="https://i.imgur.com/vpRBMiw.jpeg" alt="Fundadora de NeuroFluency" class="w-full h-full object-cover" />
-      </div>
-      <div class="space-y-4 text-ivory/70 text-sm sm:text-base leading-relaxed">
-        <p>Siempre quise hablar inglés. Sentía que era uno de esos sueños que de verdad iba a cambiarme la vida.</p>
-        <p>Probé academias, cursos online, videos de YouTube. Pasaron años y seguía sin poder sostener una conversación real.</p>
-        <p>Cuando llegué a Estados Unidos, lo poco que sabía no alcanzaba. En el trabajo necesitaba hablar inglés con mis jefes y con los clientes — y ascender dependía de eso. Pero no entendía lo suficiente, y la vergüenza de no poder responder se sentía todos los días.</p>
-      </div>
-    </div>
-
-    <p class="reveal d3 mt-6 font-display italic text-lg sm:text-xl text-grad">"El problema nunca fue mi capacidad para aprender inglés. El problema era que estaba siguiendo el método equivocado."</p>
-
-    <div class="reveal d4 mt-6 space-y-4 text-ivory/70 text-sm sm:text-base leading-relaxed">
-      <p>Empecé a investigar cómo aprenden los poliglotas — y descubrí que existía una forma mucho más natural, una que activa tu cerebro en vez de tu memoria. Muy distinta a la que enseña la educación tradicional.</p>
-      <p>De ese descubrimiento nació NeuroFluency.</p>
-      <p class="text-ivory">Hoy, más de 2.000 estudiantes han usado este método para pasar de entender inglés a hablarlo de verdad.</p>
-    </div>
-
-    <p class="reveal d5 mt-8 font-display font-semibold text-lg sm:text-xl text-ivory">No te voy a enseñar inglés como te lo enseñaron a ti. Te voy a enseñar como aprendiste tu primer idioma — porque así es como realmente funciona.</p>
-  </div>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 10-11. BONOS ============ -->
-<section id="bonos" class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 dotgrid overflow-hidden">
-  <div class="glow-blob w-[500px] h-[500px] bg-orange/25 right-0 top-0"></div>
-  <div class="relative max-w-3xl mx-auto text-center mb-14">
-    <h2 class="reveal font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory">No se trata de estudiar más, sino de <span class="text-grad">entrenar tu voz</span> en inglés.</h2>
-    <p class="reveal d1 text-ivory/50 mt-4 text-base">Además del programa, te llevas estos bonos exclusivos.</p>
-  </div>
-
-  <div class="reveal relative max-w-3xl mx-auto glass glass-violet rounded-[2rem] p-7 sm:p-10 mb-6 grid grid-cols-1 sm:grid-cols-[200px_1fr] gap-6 sm:gap-8 items-center">
-    <div class="glass rounded-2xl overflow-hidden max-w-[200px] mx-auto sm:mx-0">
-      <img src="https://i.imgur.com/gS31Jjz.jpeg" alt="Tu Copiloto de Inglés 24/7" class="w-full h-full object-cover" />
-    </div>
+<header class="hero">
+  <div class="glow" style="width:520px;height:520px;top:-140px;left:-160px;background:rgba(139,92,246,.22)"></div>
+  <div class="glow" style="width:420px;height:420px;top:160px;right:-120px;background:rgba(227,185,100,.14)"></div>
+  <div class="wrap hero-grid">
     <div>
-      <span class="badge-pill mb-4">Bono destacado</span>
-      <h3 class="font-display font-bold text-2xl sm:text-3xl text-ivory">Tu Copiloto de Inglés 24/7</h3>
-      <p class="mt-4 text-ivory/70 text-sm sm:text-base leading-relaxed">Ya usas ChatGPT. Imagina convertirlo en tu profesor de inglés disponible las 24 horas, sin que te quite un minuto extra de tu día.</p>
-      <p class="mt-3 text-ivory/70 text-sm sm:text-base leading-relaxed">En una clase corta te enseño cómo convertir a ChatGPT en tu compañero de práctica durante todo el programa: para sostener diálogos, practicar conversaciones reales y reforzar cada fase hablando, no memorizando.</p>
-      <p class="mt-3 text-ivory/70 text-sm sm:text-base leading-relaxed">Te entrego más de 50 prompts — uno para cada momento del proceso.</p>
-      <div class="flex items-center justify-between mt-6">
-        <span class="text-ivory/40 text-sm"><span class="line-through">$97</span> <span class="text-ivory font-semibold">Para ti $0</span></span>
+      <span class="eyebrow">Método NeuroInmersión</span>
+      <h1 style="margin-top:18px">Despierta el cerebro bilingüe que <span class="gold"><span class="serif">ya tienes</span></span>.</h1>
+      <p class="lead">NeuroFluency es un programa online para hablar inglés de verdad, sin memorizar reglas. Usamos el mismo mecanismo con el que aprendiste español, aplicado al inglés.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#metodo">Conoce el método</a>
+        <a class="btn btn-ghost" href="#contacto">Contáctanos</a>
       </div>
+    </div>
+    <div class="hero-img"><img src="https://i.imgur.com/vpRBMiw.jpeg" alt="Heidy, fundadora de NeuroFluency" loading="eager"></div>
+  </div>
+</header>
+
+<section class="alt">
+  <div class="wrap narrow center">
+    <span class="eyebrow">Si estás aquí, probablemente…</span>
+    <h2>Llevas años estudiando inglés y ese <span class="gold"><span class="serif">"click"</span></span> nunca llega</h2>
+  </div>
+  <div class="wrap">
+    <div class="pgrid">
+      <div class="pcard glass"><b>01</b><p>Te bloqueas y te quedas en blanco al hablar, aunque en tu cabeza sepas lo que quieres decir.</p></div>
+      <div class="pcard glass"><b>02</b><p>Entiendes el inglés "de libro", pero no a los nativos cuando hablan rápido.</p></div>
+      <div class="pcard glass"><b>03</b><p>En una reunión o una llamada con un cliente internacional, dejas que otro hable por ti.</p></div>
+      <div class="pcard glass"><b>04</b><p>Probaste colegio, apps y cursos, y sigues sin poder sostener una conversación básica.</p></div>
+    </div>
+    <p class="quote">El problema nunca fue tu capacidad. Fue el método con el que te enseñaron.</p>
+  </div>
+</section>
+
+<section id="metodo">
+  <div class="wrap narrow center">
+    <span class="eyebrow">El descubrimiento detrás del método</span>
+    <h2>Tu cerebro tiene <span class="gold"><span class="serif">dos sistemas</span></span> para un idioma</h2>
+    <p class="sub">Casi todos los métodos entrenan el primero, cuando lo que te hace falta es entrenar el segundo. A ese proceso lo llamamos NeuroInmersión.</p>
+  </div>
+  <div class="wrap">
+    <div class="sys">
+      <div class="glass off"><span class="tag r">EL QUE ENTIENDE</span><h3>Memoriza reglas y vocabulario</h3><p>Es el que te enseñaron en el colegio y el que usas para pasar un examen. Sabe la teoría, pero se congela cuando tiene que responder.</p></div>
+      <div class="glass on"><span class="tag g">EL QUE HABLA</span><h3>Responde solo, sin traducir</h3><p>El mismo sistema con el que ya hablas español perfecto, sin haber memorizado sus reglas. NeuroFluency entrena este sistema.</p></div>
     </div>
   </div>
+</section>
 
-  <div class="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-5">
-    <div class="reveal glass rounded-3xl overflow-hidden">
-      <img src="https://i.imgur.com/Hhfrzip.jpeg" alt="Reto de 21 Días acelerando tu inglés" class="w-full aspect-video object-cover" />
-      <div class="p-6">
-        <span class="num-chip text-orange-soft">01</span>
-        <h4 class="font-display font-semibold text-ivory mt-2">Reto de 21 Días acelerando tu inglés</h4>
-        <p class="mt-2 text-ivory/60 text-sm leading-relaxed">21 días de retos diarios, cortos y concretos, para sacarte de la procrastinación desde el primer día.</p>
-        <p class="mt-4 text-xs text-ivory/40"><span class="line-through">$147</span> <span class="text-ivory">Para ti $0</span></p>
-      </div>
+<section id="fases" class="alt">
+  <div class="wrap narrow center">
+    <span class="eyebrow">Cómo funciona</span>
+    <h2>Cinco fases, <span class="gold"><span class="serif">un solo camino</span></span></h2>
+    <p class="sub">Una secuencia diseñada según cómo tu cerebro realmente adquiere un idioma. Avanzas a la siguiente fase cuando terminas la anterior.</p>
+  </div>
+  <div class="wrap">
+    <div class="phases">
+      <div class="ph glass"><div class="n">01</div><h3>Despertar</h3><p>Entrenas el oído con Relatos Inmersivos: historias que te llevan de no entender nada a entender lo esencial.</p></div>
+      <div class="ph glass"><div class="n">02</div><h3>Conexión</h3><p>Dejas de traducir palabra por palabra y empiezas a reconocer frases completas.</p></div>
+      <div class="ph glass"><div class="n">03</div><h3>Inmersión</h3><p>Te sumerges en los sonidos y acentos reales del inglés cotidiano. Aquí nace la fluidez.</p></div>
+      <div class="ph glass"><div class="n">04</div><h3>Transformación</h3><p>Con repetición activa entrenas ritmo y entonación para sonar natural, no como un libro.</p></div>
+      <div class="ph glass"><div class="n">05</div><h3>Fluidez Real</h3><p>Hablas con confianza, con nativos o con práctica guiada por IA. Tu cerebro responde solo.</p></div>
     </div>
-    <div class="reveal d1 glass rounded-3xl overflow-hidden">
-      <img src="https://i.imgur.com/qN3cRBp.jpeg" alt="Workshop: Desbloquea tu Voz" class="w-full aspect-video object-cover" />
-      <div class="p-6">
-        <span class="num-chip text-violet-soft">02</span>
-        <h4 class="font-display font-semibold text-ivory mt-2">Workshop: Desbloquea tu Voz</h4>
-        <p class="mt-2 text-ivory/60 text-sm leading-relaxed">Entrena la pronunciación real del inglés: sonidos, ritmo y entonación. Armamos juntos una rutina diaria de práctica.</p>
-        <p class="mt-4 text-xs text-ivory/40"><span class="line-through">$147</span> <span class="text-ivory">Para ti $0</span></p>
-      </div>
+    <img class="phase-img" src="https://i.imgur.com/iTswy4x.png" alt="Las 5 fases de NeuroFluency: Despertar, Conexión, Inmersión, Transformación y Fluidez Real" loading="lazy">
+  </div>
+</section>
+
+<section id="resultados">
+  <div class="wrap narrow center">
+    <span class="eyebrow">Resultados reales</span>
+    <h2>Lo que dicen <span class="gold"><span class="serif">nuestros alumnos</span></span></h2>
+    <p class="sub">Personas de Ecuador, México, Colombia y Estados Unidos que pasaron de estudiar inglés a usarlo en su trabajo y en su día a día.</p>
+  </div>
+  <div class="wrap">
+    <div class="tgrid">
+      <div class="glass"><img src="https://i.imgur.com/JCEIHWc.jpeg" alt="Testimonio de alumno de NeuroFluency" loading="lazy"></div>
+      <div class="glass"><img src="https://i.imgur.com/AY26cX2.jpeg" alt="Testimonio de alumno de NeuroFluency" loading="lazy"></div>
+      <div class="glass"><img src="https://i.imgur.com/IWINlHU.png" alt="Testimonio de alumno de NeuroFluency" loading="lazy"></div>
     </div>
-    <div class="reveal d2 glass rounded-3xl overflow-hidden">
-      <img src="https://i.imgur.com/FNsAkMY.jpeg" alt="Bootcamp: Tu Primer Trabajo en Inglés" class="w-full aspect-video object-cover" />
-      <div class="p-6">
-        <span class="num-chip text-orange-soft">03</span>
-        <h4 class="font-display font-semibold text-ivory mt-2">Bootcamp: Tu Primer Trabajo en Inglés</h4>
-        <p class="mt-2 text-ivory/60 text-sm leading-relaxed">Postúlate a trabajos internacionales y cobra en dólares: tu CV, y cómo pasar la entrevista con confianza.</p>
-        <p class="mt-4 text-xs text-ivory/40"><span class="line-through">$147</span> <span class="text-ivory">Para ti $0</span></p>
-      </div>
-    </div>
-    <div class="reveal d3 glass rounded-3xl overflow-hidden">
-      <img src="https://i.imgur.com/PpeASwy.jpeg" alt="Guía: Inglés para Viajar Sin Límites" class="w-full aspect-video object-cover" />
-      <div class="p-6">
-        <span class="num-chip text-violet-soft">04</span>
-        <h4 class="font-display font-semibold text-ivory mt-2">Guía: Inglés para Viajar Sin Límites</h4>
-        <p class="mt-2 text-ivory/60 text-sm leading-relaxed">Inglés para turismo, para trabajar desde otro país, y para un proceso de estudios en el extranjero.</p>
-        <p class="mt-4 text-xs text-ivory/40"><span class="line-through">$147</span> <span class="text-ivory">Para ti $0</span></p>
+  </div>
+</section>
+
+<section id="nosotros" class="alt">
+  <div class="wrap">
+    <div class="about glass">
+      <img src="https://i.imgur.com/vpRBMiw.jpeg" alt="Heidy, fundadora de NeuroFluency" loading="lazy">
+      <div>
+        <span class="eyebrow">Quién está detrás</span>
+        <h3 style="margin-top:14px">"Yo también me quedé en blanco. Por eso sé cómo sacarte de ahí."</h3>
+        <p>Heidy probó academias, cursos online y videos durante años, y aun así no podía sostener una conversación real. Al llegar a Estados Unidos, el inglés que sabía no alcanzaba para hablar con sus jefes y crecer en su trabajo.</p>
+        <p>Investigando cómo aprenden los políglotas descubrió una forma más natural, una que activa el cerebro en vez de la memoria. De ese descubrimiento nació NeuroFluency, un método que hoy usan más de 2.000 estudiantes.</p>
+        <div class="mission">No te enseñamos inglés como te lo enseñaron a ti. Te enseñamos como aprendiste tu primer idioma.</div>
       </div>
     </div>
   </div>
 </section>
 
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 12. GARANTÍAS ============ -->
-<section class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6">
-  <div class="max-w-3xl mx-auto text-center mb-4">
-    <h2 class="reveal font-display font-bold text-3xl sm:text-5xl text-ivory">El riesgo lo asumo yo</h2>
-    <p class="reveal d1 mt-4 text-ivory/55 text-sm sm:text-base max-w-lg mx-auto">Sé lo que puedes estar pensando: ya lo intentaste antes. Por eso, aquí, el riesgo es mío, no tuyo.</p>
-    <div class="reveal d2 mx-auto mt-10" style="width:113px;">
-      <img src="https://i.imgur.com/yEevirm.png" alt="Garantías NeuroFluency" class="w-full rounded-2xl" style="width:113px;height:113px;object-fit:contain;" />
-    </div>
-  </div>
-  <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-5 mt-12">
-    <div class="reveal glass rounded-3xl p-7 text-center">
-      <div class="w-12 h-12 mx-auto rounded-full glass glass-orange flex items-center justify-center mb-4"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFA35C" stroke-width="2"><path d="M3 12a9 9 0 109-9 9.75 9.75 0 00-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></div>
-      <h3 class="font-display font-semibold text-ivory">Devolución sin preguntas — 7 días</h3>
-      <p class="mt-2 text-ivory/55 text-sm leading-relaxed">Entra, revisa el contenido, empieza las primeras lecciones. Si no es para ti, un mensaje basta. Devolución del 100%.</p>
-    </div>
-    <div class="reveal d1 glass rounded-3xl p-7 text-center">
-      <div class="w-12 h-12 mx-auto rounded-full glass glass-violet flex items-center justify-center mb-4"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6A9FF" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
-      <h3 class="font-display font-semibold text-ivory">Garantía de acompañamiento</h3>
-      <p class="mt-2 text-ivory/55 text-sm leading-relaxed">No conozco a ningún alumno que haya completado las 5 fases y no note un cambio real. Si algo no funcionó, agenda una sesión conmigo.</p>
-    </div>
-    <div class="reveal d2 glass rounded-3xl p-7 text-center">
-      <div class="w-12 h-12 mx-auto rounded-full glass flex items-center justify-center mb-4"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E056FD" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
-      <h3 class="font-display font-semibold text-ivory">Acceso vitalicio</h3>
-      <p class="mt-2 text-ivory/55 text-sm leading-relaxed">Una sola compra, acceso de por vida. Cualquier módulo nuevo que agregue, lo recibes gratis. Para siempre.</p>
-    </div>
-  </div>
-  <p class="reveal d3 text-center text-ivory/40 text-sm mt-10">Tres garantías. Una sola razón: que el miedo a equivocarte no sea lo que te frene de intentarlo.</p>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 13. STACK + COMPARACIÓN + PRICING ============ -->
-<section id="pricing" class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 dotgrid overflow-hidden">
-  <div class="glow-blob w-[600px] h-[600px] bg-violet/25 left-1/2 -translate-x-1/2 top-0"></div>
-
-  <div class="relative max-w-3xl mx-auto text-center mb-12">
-    <h2 class="reveal font-display font-bold text-3xl sm:text-5xl leading-[1.15] text-ivory">Todo lo que necesitas para hablar inglés con confianza, en un solo lugar</h2>
-  </div>
-
-  <div class="reveal max-w-2xl mx-auto mb-12">
-    <img src="https://i.imgur.com/1deq1z0.jpeg" alt="NeuroFluency — todo el programa" class="w-full rounded-2xl" />
-  </div>
-
-  <div class="reveal relative max-w-2xl mx-auto glass glass-orange rounded-[2rem] p-7 sm:p-10 mb-16">
-    <div class="space-y-3 text-sm sm:text-base">
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-orange-soft">✓</span><span class="text-ivory/85">NeuroFluency English Course — Programa completo, 5 fases</span></span><span class="text-ivory/40 line-through shrink-0 ml-3">$297</span></div>
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-orange-soft">✓</span><span class="text-ivory/85">Acceso vitalicio y actualizaciones gratis para siempre</span></span><span class="text-ivory/40 shrink-0 ml-3">Incluido</span></div>
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-violet-soft">✓</span><span class="text-ivory/85">Bono destacado — Tu Copiloto de Inglés 24/7</span></span><span class="text-ivory/40 line-through shrink-0 ml-3">$97</span></div>
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-violet-soft">✓</span><span class="text-ivory/85">Bono 1 — Reto de 21 Días</span></span><span class="text-ivory/40 line-through shrink-0 ml-3">$147</span></div>
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-violet-soft">✓</span><span class="text-ivory/85">Bono 2 — Workshop: Desbloquea tu Voz</span></span><span class="text-ivory/40 line-through shrink-0 ml-3">$147</span></div>
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-violet-soft">✓</span><span class="text-ivory/85">Bono 3 — Bootcamp: Tu Primer Trabajo en Inglés</span></span><span class="text-ivory/40 line-through shrink-0 ml-3">$147</span></div>
-      <div class="flex gap-3 justify-between"><span class="flex gap-3"><span class="text-violet-soft">✓</span><span class="text-ivory/85">Bono 4 — Guía: Inglés para Viajar Sin Límites</span></span><span class="text-ivory/40 line-through shrink-0 ml-3">$147</span></div>
-    </div>
-    <div class="divider my-6"></div>
-    <div class="flex justify-between items-center">
-      <span class="text-ivory/60 text-sm">Valor total del programa + todos los bonos</span>
-      <span class="text-ivory/40 text-sm line-through">$982 USD</span>
-    </div>
-  </div>
-
-  <!-- comparación de costo -->
-  <div class="relative max-w-4xl mx-auto text-center mb-8">
-    <h3 class="reveal font-display font-semibold text-2xl sm:text-3xl text-ivory">¿Cuánto cuesta REALMENTE aprender inglés?</h3>
-    <p class="reveal d1 text-ivory/45 mt-2 text-sm">Antes de ver tu inversión, mira lo que cuesta el camino tradicional.</p>
-  </div>
-  <div class="relative max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4 mb-4">
-    <div class="reveal glass rounded-2xl p-6 text-center"><span class="text-xs uppercase tracking-widest text-ivory/40">LATAM</span><p class="font-display font-bold text-2xl text-ivory mt-2">~$1,800</p><p class="text-xs text-ivory/40 mt-2">Academia completa, y sigues sin hablar con soltura.</p></div>
-    <div class="reveal d1 glass rounded-2xl p-6 text-center"><span class="text-xs uppercase tracking-widest text-ivory/40">Estados Unidos</span><p class="font-display font-bold text-2xl text-ivory mt-2">~$7,400</p><p class="text-xs text-ivory/40 mt-2">Academia intensiva, mismo resultado.</p></div>
-    <div class="reveal d2 glass glass-violet rounded-2xl p-6 text-center"><span class="text-xs uppercase tracking-widest text-violet-soft">NeuroFluency</span><p class="font-display font-bold text-2xl text-grad mt-2">$197</p><p class="text-xs text-ivory/50 mt-2">Un solo pago. Hablas, no solo entiendes.</p></div>
-  </div>
-  <p class="reveal d3 max-w-lg mx-auto text-center text-ivory/45 text-sm leading-relaxed mb-16">Pero el costo real nunca fue solo el dinero. Fue cada oportunidad que dejaste pasar porque el inglés te frenó — el trabajo, el cliente, el viaje pospuesto.</p>
-
-  <!-- pricing buttons -->
-  <div class="relative max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-5">
-    <div class="reveal glass glass-orange rounded-3xl p-7 text-center">
-      <span class="text-xs uppercase tracking-widest text-ivory/40">Pago único</span>
-      <p class="font-display font-bold text-4xl text-ivory mt-2">$197</p>
-      <p class="text-xs text-ivory/40 mt-1">Pago seguro · Acceso inmediato</p>
-      <a href="https://pay.hotmart.com/Y105709592X?off=k8wf2b3u" target="_blank" rel="noopener" class="btn-primary cta-zoom rounded-full px-6 py-3 text-sm mt-5 w-full inline-block">Quiero activar mi fluidez</a>
-    </div>
-    <div class="reveal d1 glass rounded-3xl p-7 text-center">
-      <span class="text-xs uppercase tracking-widest text-ivory/40">Pago a cuotas</span>
-      <p class="font-display font-bold text-4xl text-ivory mt-2">$79<span class="text-base text-ivory/40">/mes</span></p>
-      <p class="text-xs text-ivory/40 mt-1">3 cuotas · Acceso inmediato</p>
-      <a href="https://pay.hotmart.com/Y105709592X?off=jih1uyxu&bid=1788991812379" target="_blank" rel="noopener" class="btn-ghost rounded-full px-6 py-3 text-sm mt-5 w-full inline-block">Pagar a cuotas</a>
-    </div>
-  </div>
-  <p class="text-center text-ivory/30 text-xs mt-6 flex items-center justify-center gap-1.5">
-    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
-    Pago 100% seguro, privado y encriptado
-  </p>
-</section>
-
-<div class="divider max-w-4xl mx-auto"></div>
-
-<!-- ============ 14. FAQ ============ -->
-<section class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6">
-  <div class="max-w-2xl mx-auto text-center mb-12">
-    <h2 class="reveal font-display font-bold text-3xl sm:text-4xl text-ivory">Si aún tienes dudas, te resuelvo algunas</h2>
-  </div>
-  <div class="max-w-2xl mx-auto space-y-3" id="faqList">
-    <div class="reveal accordion glass rounded-2xl p-5 cursor-pointer">
-      <div class="flex justify-between items-center faq-toggle"><span class="text-ivory font-medium text-sm sm:text-base">¿Y si creo que no soy bueno para los idiomas?</span><span class="accordion-icon text-orange-soft text-xl leading-none">+</span></div>
-      <div class="accordion-body"><p class="text-ivory/55 text-sm mt-3 leading-relaxed">El problema nunca fue tu capacidad. Fue el método con el que te enseñaron. NeuroFluency está diseñado para gente que lleva años entendiendo inglés sin poder hablarlo. Si eso te describe, estás donde tienes que estar.</p></div>
-    </div>
-    <div class="reveal d1 accordion glass rounded-2xl p-5 cursor-pointer">
-      <div class="flex justify-between items-center faq-toggle"><span class="text-ivory font-medium text-sm sm:text-base">¿En qué se diferencia esto de otros cursos que ya probé?</span><span class="accordion-icon text-orange-soft text-xl leading-none">+</span></div>
-      <div class="accordion-body"><p class="text-ivory/55 text-sm mt-3 leading-relaxed">Los cursos tradicionales entrenan tu memoria: reglas, listas, exámenes. NeuroFluency entrena el sistema que realmente te hace hablar — el mismo con el que aprendiste español.</p></div>
-    </div>
-    <div class="reveal d2 accordion glass rounded-2xl p-5 cursor-pointer">
-      <div class="flex justify-between items-center faq-toggle"><span class="text-ivory font-medium text-sm sm:text-base">¿Y si no tengo tiempo?</span><span class="accordion-icon text-orange-soft text-xl leading-none">+</span></div>
-      <div class="accordion-body"><p class="text-ivory/55 text-sm mt-3 leading-relaxed">El programa avanza en sesiones cortas, a tu ritmo, sin fecha límite. No necesitas horas libres cada día — necesitas constancia, y el sistema te la facilita.</p></div>
-    </div>
-    <div class="reveal d3 accordion glass rounded-2xl p-5 cursor-pointer">
-      <div class="flex justify-between items-center faq-toggle"><span class="text-ivory font-medium text-sm sm:text-base">¿Y si la inversión me parece alta?</span><span class="accordion-icon text-orange-soft text-xl leading-none">+</span></div>
-      <div class="accordion-body"><p class="text-ivory/55 text-sm mt-3 leading-relaxed">Compáralo con una academia tradicional — cientos o miles de dólares al año. Aquí es un solo pago, acceso de por vida, y garantía de devolución en 7 días.</p></div>
-    </div>
-    <div class="reveal d4 accordion glass rounded-2xl p-5 cursor-pointer">
-      <div class="flex justify-between items-center faq-toggle"><span class="text-ivory font-medium text-sm sm:text-base">¿Qué pasa si empiezo desde cero?</span><span class="accordion-icon text-orange-soft text-xl leading-none">+</span></div>
-      <div class="accordion-body"><p class="text-ivory/55 text-sm mt-3 leading-relaxed">El programa empieza justo ahí — en la Fase 1, Despertar, diseñada para quien parte desde cero. No necesitas base previa.</p></div>
-    </div>
-    <div class="reveal d5 accordion glass rounded-2xl p-5 cursor-pointer">
-      <div class="flex justify-between items-center faq-toggle"><span class="text-ivory font-medium text-sm sm:text-base">¿Qué obtengo al finalizar el programa?</span><span class="accordion-icon text-orange-soft text-xl leading-none">+</span></div>
-      <div class="accordion-body"><p class="text-ivory/55 text-sm mt-3 leading-relaxed">Acceso vitalicio a las 5 fases completas, todos los bonos, la comunidad y el certificado NeuroFluency al completar el proceso.</p></div>
+<section id="contacto">
+  <div class="wrap narrow">
+    <div class="contact glass">
+      <span class="eyebrow">Contacto</span>
+      <h2>¿Tienes preguntas sobre <span class="gold"><span class="serif">NeuroFluency</span></span>?</h2>
+      <p class="sub" style="margin-inline:auto">Escríbenos y te respondemos personalmente.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="mailto:contacto@englishwithheidy.com">Escríbenos por correo</a>
+        <a class="btn btn-ghost" href="https://desafio.englishwithheidy.com/">Clases gratuitas en vivo</a>
+      </div>
+      <div class="cinfo">
+        <div><small>Correo</small><b>contacto@englishwithheidy.com</b></div>
+        <div><small>Teléfono</small><b>+593 99 296 9267</b></div>
+        <div><small>Ubicación</small><b>Cuenca, Azuay, Ecuador</b></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 15. CIERRE FINAL ============ -->
-<section class="relative bg-ink py-16 sm:py-32 px-5 sm:px-6 overflow-hidden dotgrid">
-  <div class="glow-blob w-[500px] h-[500px] bg-orange/25 -left-32 top-0"></div>
-  <div class="glow-blob w-[500px] h-[500px] bg-violet/25 -right-32 bottom-0"></div>
-  <div class="reveal relative max-w-2xl mx-auto text-center">
-    <h2 class="font-display font-bold text-3xl sm:text-5xl text-ivory leading-tight">Si llegaste hasta acá, no es casualidad.</h2>
-    <div class="mt-6 text-ivory/60 text-sm sm:text-base leading-relaxed space-y-3">
-      <p>Llevas tiempo sabiendo que el inglés te frena. Lo has pensado. Lo has postergado.</p>
-      <p>Tu cerebro bilingüe sigue ahí. Solo está dormido.</p>
-      <p>¿Cuántas conversaciones más vas a dejar pasar en silencio?</p>
-      <p>Nadie se siente lista esperando. Se siente lista entrenando.</p>
+<footer>
+  <div class="wrap">
+    <p class="legal"><strong>NeuroFluency English Course</strong> y <strong>English With Heidy</strong> son marcas operadas por <strong>DOMINGUEZ PANCHI PABLO ANDRES</strong> · RUC <strong>0105396667001</strong><br>
+    Tarqui 19-25 y Coronel Guillermo Harris, Cuenca, Azuay, Ecuador · Tel. +593 99 296 9267 · <a href="mailto:contacto@englishwithheidy.com" style="color:var(--gold)">contacto@englishwithheidy.com</a></p>
+    <div class="flinks">
+      <a href="/privacidad.html">Política de privacidad</a>
+      <a href="/terminos.html">Términos y condiciones</a>
     </div>
-    <p class="mt-6 font-display font-semibold text-lg sm:text-xl text-grad">Yo ya activé el método. Tú solo tienes que decidir activarte tú.</p>
-    <a href="https://pay.hotmart.com/Y105709592X?off=k8wf2b3u" target="_blank" rel="noopener" class="btn-primary cta-zoom inline-flex mt-8 rounded-full px-8 py-4 text-sm sm:text-base items-center gap-2">
-      Despierta mi cerebro bilingüe
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
+    <p class="disc">© 2026 NeuroFluency. Todos los derechos reservados. Los resultados de aprendizaje dependen de la práctica y la constancia de cada persona. Este sitio no forma parte de Facebook ni de Meta Platforms, Inc.</p>
   </div>
-</section>
-
-<footer class="relative bg-ink border-t border-white/5 py-10 px-5 sm:px-6">
-  <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-    <div class="flex items-center gap-2">
-      <svg width="20" height="16" viewBox="0 0 60 46" fill="none"><path stroke="#FF9A56" d="M28 8C22 4 12 6 10 14C6 15 4 20 6 24C4 28 6 33 10 34C11 39 17 42 22 40C25 42 28 40 28 37V11C28 9.5 28.5 8.8 28 8Z" stroke-width="1.6"/><path stroke="#B266FF" d="M32 8C38 4 48 6 50 14C54 15 56 20 54 24C56 28 54 33 50 34C49 39 43 42 38 40C35 42 32 40 32 37V11C32 9.5 31.5 8.8 32 8Z" stroke-width="1.6"/></svg>
-      <span class="font-display text-ivory/70 text-sm">NeuroFluency</span>
-    </div>
-    <p class="text-ivory/30 text-xs">© <span id="year"></span> NeuroFluency English. Todos los derechos reservados.</p>
-    <div class="flex gap-5 text-xs text-ivory/35"><a href="#" class="hover:text-ivory/60">Términos</a><a href="#" class="hover:text-ivory/60">Privacidad</a></div>
-  </div>
-  <p class="max-w-5xl mx-auto text-center text-ivory/20 text-[11px] mt-6">Este sitio no es parte del sitio web de Meta/Facebook, ni está respaldado por Meta de ninguna manera.</p>
 </footer>
-
-
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  (function(){
-    var totalSeconds = 30*60;
-    var el = document.getElementById('countdown');
-    function tick(){
-      var m = Math.floor(totalSeconds/60), s = totalSeconds%60;
-      el.textContent = String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
-      totalSeconds = totalSeconds > 0 ? totalSeconds - 1 : 30*60;
-    }
-    tick(); setInterval(tick, 1000);
-  })();
-
-  (function(){
-    var items = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) { items.forEach(i=>i.classList.add('in')); return; }
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold:0.15, rootMargin:'0px 0px -60px 0px' });
-    items.forEach(i=>io.observe(i));
-  })();
-
-  (function(){
-    var el = document.getElementById('typewriterPhrase');
-    if (!el) return;
-    var fullText = el.getAttribute('data-text') || '';
-    function typeOut(){
-      var i = 0;
-      var interval = setInterval(function(){
-        i++;
-        el.textContent = fullText.slice(0, i);
-        if (i >= fullText.length) clearInterval(interval);
-      }, 45);
-    }
-    if (!('IntersectionObserver' in window)) { el.textContent = fullText; return; }
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting){ typeOut(); io.unobserve(e.target); } });
-    }, { threshold:0.4 });
-    io.observe(el);
-  })();
-
-  (function(){
-    document.querySelectorAll('.video-wrap').forEach(function(wrap){
-      var video = wrap.querySelector('video');
-      var overlay = wrap.querySelector('.play-overlay');
-      if (!video || !overlay) return;
-      overlay.addEventListener('click', function(){
-        video.play();
-        overlay.classList.add('hidden');
-      });
-      video.addEventListener('play', function(){ overlay.classList.add('hidden'); });
-    });
-  })();
-
-  (function(){
-    document.querySelectorAll('.faq-toggle').forEach(function(t){
-      t.addEventListener('click', function(){
-        var acc = t.closest('.accordion');
-        var wasOpen = acc.classList.contains('open');
-        document.querySelectorAll('.accordion.open').forEach(a=>a.classList.remove('open'));
-        if (!wasOpen) acc.classList.add('open');
-      });
-    });
-  })();
-</script>
 
 </body>
 </html>
